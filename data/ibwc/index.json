@@ -3,35 +3,35 @@
   "name": "Rio Grande at Johnson Ranch nr Castolon, TX (IBWC 08375000)",
   "unit": "cfs",
   "start": "1936-04-01",
-  "end": "2026-12-02",
-  "days": 33117
+  "end": "2026-12-03",
+  "days": 33118
  },
  "presidio": {
   "name": "Rio Grande below Rio Conchos nr Presidio, TX (IBWC 08374200)",
   "unit": "cfs",
   "start": "1900-05-01",
-  "end": "2026-12-02",
-  "days": 40108
+  "end": "2026-12-03",
+  "days": 40109
  },
  "conchos_ojinaga": {
   "name": "Rio Conchos nr Ojinaga, Chih. (IBWC 08373000)",
   "unit": "cfs",
   "start": "1954-04-01",
-  "end": "2026-12-02",
-  "days": 26502
+  "end": "2026-12-03",
+  "days": 26503
  },
  "terlingua": {
   "name": "Terlingua Creek nr Terlingua, TX (IBWC 08374500)",
   "unit": "cfs",
   "start": "1932-01-01",
-  "end": "2026-12-02",
-  "days": 34666
+  "end": "2026-12-03",
+  "days": 34667
  },
  "la_boquilla": {
   "name": "La Boquilla Reservoir storage, Rio Conchos (CONAGUA via IBWC)",
   "unit": "million m3",
   "start": "1993-01-01",
-  "end": "2026-12-02",
-  "days": 12274
+  "end": "2026-12-04",
+  "days": 12276
  }
 }
