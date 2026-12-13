@@ -17,8 +17,8 @@
   "name": "Rio Conchos nr Ojinaga, Chih. (IBWC 08373000)",
   "unit": "cfs",
   "start": "1954-04-01",
-  "end": "2026-12-11",
-  "days": 26511
+  "end": "2026-12-12",
+  "days": 26512
  },
  "terlingua": {
   "name": "Terlingua Creek nr Terlingua, TX (IBWC 08374500)",
@@ -31,7 +31,7 @@
   "name": "La Boquilla Reservoir storage, Rio Conchos (CONAGUA via IBWC)",
   "unit": "million m3",
   "start": "1993-01-01",
-  "end": "2026-12-11",
-  "days": 12283
+  "end": "2026-12-12",
+  "days": 12284
  }
 }
